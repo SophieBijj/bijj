@@ -1,2 +1,8 @@
 [build]
   publish = "."
+
+[[redirects]]
+  from = "/circlesongcamp/*"
+  to = "https://circlesongcamp.com/:splat"
+  status = 301
+  force = true
